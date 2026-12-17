@@ -1,0 +1,17 @@
+# Private bench inputs
+/CODE FOR NODE A.txt
+/CODE FOR NODE B.txt
+**/local_tags.h
+.env
+.env.*
+*.pem
+*.key
+# Browser exports, build output and editor settings
+SENTRY_*.csv
+SENTRY_*.json
+*.bin
+*.elf
+*.hex
+.vscode/
+.DS_Store
+Thumbs.db
